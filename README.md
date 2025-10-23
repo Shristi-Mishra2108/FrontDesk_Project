@@ -30,3 +30,11 @@ Future Enhancement:
 -In this we can implement livekit voice assistant.
 -Also we can scale it for the maximum users
 -Use with the real time chat application,etc.
+
+Backend port:
+http://localhost:4000
+
+
+Frontend port:
+http://localhost:5173
+
